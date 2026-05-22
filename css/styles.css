@@ -1,0 +1,702 @@
+html {
+    font-size: 62.5%; /*Reset de REMS*/
+}
+
+body { 
+    font-family: "Lato", sans-serif;
+}
+
+/*Globales*/
+.contenedor {
+    /*Toma todo el espacio posible sin pasarse al 1200 no puede pasarse*/
+    max-width: 120rem; /*1200 pixeles*/
+    margin: 0 auto;
+
+}
+
+img {
+    max-width: 100%;
+}
+
+/*Header*/
+
+.site-header { 
+    background-color: #333;
+    padding: 1rem 0 3rem 0;
+}
+
+.site-header.inicio {
+    background-image: url(../img/header.jpg);
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    min-height: 60rem;
+
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+.contenido-header {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+.hero-contenedor {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+}
+
+.hero-contenedor h1 {
+    color: #fff;
+    font-size: 3.2rem;
+    font-weight: 700;
+    max-width: 60rem;
+    margin-bottom: 6rem;
+    line-height: 1.2;
+}
+
+
+/*Menu navegacion header*/
+/*flex permite posicionar el logo del lado izquierdo y el menu del lado derecho*/
+/*flex-end - posiciona lado derecho/*
+/*flex-start - derecha*/
+/*flex-center: l o muestra en el centro*/
+/*Propiedad space - deja especios iguales entre los elementos*/
+.barra {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 3rem;
+    width: 100%;
+}
+
+.menu-hamburguesa { 
+    background: none; 
+    border: none; 
+    font-size: 3rem; 
+    color: #fff;
+    cursor: pointer;
+}
+
+/*Navegacion*/
+
+/* Menú oculto */
+.navegacion {
+    display: none;
+    gap: 1.5rem;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.95);
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.navegacion.activo {
+    display: flex;
+}
+.navegacion a {
+    display: flex;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.8rem;
+    padding: 1.5rem 0;
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+.navegacion a:hover {
+    color: #71B100;
+}
+.navegacion a:last-of-type {
+    margin: 0;
+}
+
+/*Seccion mas sobre nosotros*/
+.contenedor-seccion {
+    max-width: 120rem;
+    margin: 0 auto; 
+    padding: 5rem 0; 
+}
+
+.contenedor-seccion h2{
+    text-align: center;
+    margin-bottom: 5rem; 
+    margin-top: 0;
+    font-size: 3.2rem;
+    color: #333333;
+}
+
+.iconos-seccion {
+    display: block;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.icono {
+    text-align: center;
+}
+
+.icono img {
+    height: 10rem;
+    margin-bottom: 2rem;
+}
+
+.icono h3 {
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    font-size: 2.0rem;
+    color: #333333;
+}
+
+.icono p {
+    color: #666666;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+/*Propiedades main*/
+
+.anuncios-contenedor h2 {
+    text-align: center;
+    margin-bottom: 4rem;
+    margin-top: 1.5;
+    font-size: 3.2rem;
+    color: #333;
+}
+
+.contenedor-anuncios { 
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 120rem;
+    margin: 0 auto; 
+    padding-top: 0;
+    gap: 2rem;
+    margin-bottom: 2.4rem;
+}
+
+.anuncio {
+    flex: 0 0 calc(33.333% - 2rem);
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;  
+}
+
+.imagen-anuncio {
+    height: 18rem;
+}
+
+.imagen-anuncio img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido-anuncio {
+    padding: 2rem; 
+    display: flex; 
+    flex-direction: column;
+    flex: 1;
+}
+
+.contenido-anuncio h3 { 
+    margin-top: 0;
+    font-size: 2.0rem;
+    color: #333;
+}
+
+.contenido-anuncio a {
+    text-align: center;
+}
+
+.descripcion-anuncio {
+     color: #222222;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+
+.precio {
+    color: #71B100;
+    FONT-WEIGHT: 700;
+    font-size: 2rem;
+    margin-top: 0;
+    margin-right: 1.rem;
+}
+
+.iconos-caracteristicas { 
+    list-style: none;
+    padding: 0; 
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 3rem;
+    flex: 1;
+    max-width: 500px;
+}
+
+.iconos-caracteristicas li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.iconos-caracteristicas li img { 
+    width: 3rem;
+    margin-right: 0.2rem;
+}
+.boton-naranja { 
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    background-color: #e67e22;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.boton-verde { 
+    display: flex;
+    justify-content: flex-end;
+    max-width: 120rem;
+    margin: 0 auto;
+    margin-bottom: 4rem;
+}
+
+.boton-verde a {
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    background-color: #71B100;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/*contacto home */
+
+.imagen-contacto {
+    background-image: url(../img/encuentra.jpg);
+    height: 40rem;
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    align-items: center; 
+}
+
+.contenido-contacto {
+    flex: 1;
+    color: #fff;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.contenido-contacto p {
+    font-size: 1.8rem;
+}
+
+/*Seccion inferior*/
+
+.seccion-inferior { 
+    display: flex;
+    gap: 2rem;
+    margin-top: 6rem;
+}
+
+.seccion-inferior h3 { 
+    font-size: 2.4rem;
+}
+
+
+.seccion-inferior .blog { 
+    flex-basis: 60%;
+}
+
+.seccion-inferior .testimoniales {
+    flex-basis: calc(40% - 2rem);
+}
+
+.entrada-blog { 
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.entrada-blog :last-of-type {
+    margin-bottom: 0;
+}
+
+.entrada-blog .imagen { 
+    flex-basis: 40%;
+}
+
+.entrada-blog .imagen img { 
+    width: 100%;
+    display: block;
+}
+
+.entrada-blog .texto-entrada {
+    flex-basis: calc(60% - 3rem);
+}
+.texto-entrada a { 
+    color: #000;
+    text-decoration: none;
+}
+
+.texto-entrada h4 { 
+    margin: 0;
+    line-height: 1.4;
+    font-size: 2.4rem;
+}
+
+.texto-entrada p { 
+    font-size: 1.3rem;
+}
+.texto-entrada h4::after {
+    content: '';
+    display: block;
+    width: 15rem;
+    height: .5rem;
+    background-color: #71B100;
+
+    margin-top: 1rem;
+}
+
+.texto-entrada span {
+    color: #E08709;
+}
+
+.centrar-texto {
+    text-align: center;
+    font-weight: 300;
+}
+
+/*Testimoniales estilos */ 
+
+.testimoniales { 
+    background-color: #71B100;
+    font-size: 2.4rem;
+    padding: 2rem;
+    color: #fff;
+    border-radius: 2rem;
+    margin-top: 2rem;
+}
+
+.testimonial p {
+    text-align: right;
+}
+
+.testimonial blockquote::before { 
+    content: '';
+    background-image: url(../img/comilla.svg);
+    width: 4rem;
+    height: 4rem;
+    position: absolute;
+    left: -2rem;
+}
+
+.testimonial blockquote { 
+    position: relative;
+    padding-left: 5rem;
+    font-weight: 300;
+}
+
+/*Utilidades*/
+
+.seccion {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.fw-300 {
+    font-weight: 300; 
+    font-size: 2.5rem;
+}
+
+.contenido-centrado { 
+    font-size: 1.4rem;
+    line-height: 2.0rem;
+    justify-content: justify;
+}
+
+.centrar-texto { 
+    text-align: center;
+}
+.contenido-centrado {
+    max-width: 800px;
+}
+
+/*Footer*/
+.site-footer { 
+    background-color: #333;
+    margin: 0;
+    margin-top: 5rem;
+}
+
+.contenedor-footer { 
+    padding: 3rem 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.copyright { 
+    margin: 0;
+    color: #fff;
+}
+
+/*Codigo para Paginas Internas*/
+/*Nosotros*/
+.contenido-nosotros {
+    display: grid;
+    grid-template-columns: 1fr; /* UNA COLUMNA */
+    row-gap: 3rem;
+    margin-top: 3rem;
+}
+
+.texto-nosotros blockquote {
+    font-weight: 900;
+    font-size: 2rem;
+    margin: 0;
+    padding: 0 0 3rem 0;
+    text-align: center;
+}
+
+.texto-nosotros p {
+    font-size: 1.5rem;
+    text-align: justify;
+    line-height: 1.9rem;
+}
+
+.contenedor h1 { 
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+/*Anuncio*/
+
+.resumen-propiedad { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*Contacto*/
+
+.contacto { 
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+.contenedor h2 { 
+    font-size: 2.4rem;
+    margin-bottom: 3rem;
+}
+
+fieldset {
+    border: 1px solid #e1e1e1;
+    padding: 4rem;
+    margin-bottom: 3rem;
+    border-radius: .5rem;
+}
+
+legend { 
+    font-size: 2rem;
+    color: #333;
+    padding: 0 1rem;
+}
+
+label {
+    font-weight: 700;
+    display: block;
+    text-transform: uppercase;
+    margin-bottom: .5rem;
+    
+}
+
+/*Texto dentro del form*/
+.contacto p {
+    font-size: 1.4rem;
+    color: #4f4f4f;
+    margin: 2rem 0 1rem 0;
+}
+
+/*Inputs, textarea, select*/
+
+input:not([type="submit"]),
+textarea,
+select {
+    padding: 1rem;
+    display: block;
+    width: 100%;
+    background-color: #e1e1e1;
+    margin-bottom: 2rem;
+    border: none; 
+    border-radius: 1rem;
+    font-size: 1.4rem;
+}
+
+/*Textarea*/
+textarea { 
+
+    height: 20rem;
+    resize: vertical;
+}
+
+select { 
+    appearance: none; 
+    -webkit-appearance: none;
+}
+
+/*Radios*/
+input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
+/*=========================
+FORMA DE CONTACTO
+=========================*/
+
+.forma-contacto { 
+    display: flex;
+    gap: 2rem; 
+    align-items: center;
+}
+
+.forma-contacto label { 
+    font-weight: 400;
+}
+
+/*=====================
+BOTON
+=======================*/
+
+.boton-enviar { 
+    display: block;
+    margin: 0 auto;
+    background-color: #71B100;
+    color: #fff;
+    border:none;
+    padding: 1.2rem 3rem;
+    font-size: 1.6rem;
+    font-weight: 700; 
+    cursor: pointer; 
+    border-radius: .5rem;
+    margin-top: -1rem;
+}
+
+/* Centrar botón */
+input[type="submit"].boton-{
+    display: block;
+    margin: 3rem auto 0 auto;
+}
+
+
+
+
+/*======================MEDIA QUARIES============================*/
+/*contacto*/
+/* Estilos generales */
+.contenedor {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* Media query para pantallas pequeñas */
+/*media quaries index*/
+
+.contenedor-anuncios { 
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.seccion-inferior {
+    display: flex;
+    flex-direction: column; /* uno debajo del otro */
+    gap: 4rem;
+}
+
+/*TABLET*/
+@media (min-width: 768px) {
+
+    .menu-hamburguesa {
+        display: none;
+    }
+
+    .navegacion {
+        display: flex;
+        position: static;
+        flex-direction: row;
+        width: auto;
+        background-color: transparent;
+    }
+
+    .navegacion a {
+        padding: 0;
+        margin-left: 2rem;
+    }
+
+    .contenedor-anuncios { 
+        flex-direction: row; 
+        flex-wrap: wrap;
+    }
+
+    .anuncio { 
+        flex: 0 0 calc(50% - 1rem);
+    }
+
+    .iconos-seccion { 
+        display: flex;
+        justify-content: space-between;
+        gap: 3rem;
+    }
+
+    .contenido-nosotros {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 4rem;
+        align-items: center;
+    }
+
+    .iconos-caractersiticas { 
+        justify-content: space-around;
+    }
+}
+
+/*DESKTOP*/
+@media (min-width: 1024px) { 
+    .anuncio { 
+        flex: 0 0 calc(33.3% - 1.5rem);
+    }
+
+    .seccion-inferior {
+        flex-direction: row;
+    }
+
+    .imagen-contacto {
+        display: flex;
+        align-items: center;
+    }
+
+    .contenido-contacto {
+        text-align: left;
+    }
+    
+}
+
+/*Estilos js*/
+#contacto-telefono {
+    display: none;
+}

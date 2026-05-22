@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conoce más Sobre Nosotros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;700;900&display=swap" rel="stylesheet">
+    <!--Normalize CSS - sirve para hacer que los estilos se vean iguales en todos los navegadores.-->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="contenedor contenido-header">
+            <div class="barra">
+        <a href="/">
+        <img src="/img/logo.svg" alt="Logotico de Bíenes Raices">
+        </a>
+
+        <button class="menu-hamburguesa" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <nav class="navegacion">
+    <a href="nosotros.html">Nosotros</a>
+    <a href="anuncios.html">Anuncios</a>
+    <a href="blog.html">Blog</a>
+    <a href="contacto.html">Contacto</a>
+    </nav>
+    </div>
+
+    </header>
+
+    <div class="contenedor">
+    <h1 class="fw-300 centrar-texto">Contacto</h1>
+    <img src="img/destacada3.jpg" alt="Imagen principal">
+
+    <main class="contenedor seccion contenido-centrado">
+        <h2 class="fw-300 centrar-texto">Llena el formulario de contacto</h2>
+        
+        <form class="contacto" action="">
+
+            <fieldset>
+                <legend>Información Personal</legend>
+             <label for="nombre">Nombre:</label>
+             <input type="text" id="nombre" placeholder="Tu Nombre">
+
+             <label for="email">E-mail</label>
+             <input type="email" id="email" placeholder="Tu correo electrónico" required>
+
+             <label for="telefono">Teléfono:</label>
+             <input type="tel" id="telefono" placeholder="Tu Teléfono" required>
+
+             <label for="mensaje">Mensaje:</label>
+             <textarea  id="mesanje"></textarea>
+
+            </fieldset>
+            
+            <fieldset>
+                <legend>Información sobre la Propiedad</legend>
+                <label for="opciones">Vende o Compra</label>
+                <select id="opciones">
+                    <option value="" disable selected>-- Seleccione</option>
+                    <option value="Compra">Compra</option>
+                    <option value="Vende">Vende</option>
+                </select>
+            
+                <label for="cantidad">Cantidad:</label>
+                <input type="number" min="0">
+            </fieldset>
+
+            <fieldset>
+                <legend>Contacto</legend>
+                <p>Como desea ser Contactado:</p>
+                <!--se permite elegir uno otro -->
+
+                <div class="forma-contacto">
+                 <label for="telefono">Teléfono</label>
+                 <input type="radio" name="contacto" value="telefono" id="telefono">
+
+                 <label for="correo">E-mail</label>
+                 <input type="radio" name="contacto" value="correo" id="correo">
+                </div>
+
+                <p>Si eligió Teléfono, elija la fecha y la hora</p>
+                <div id="contacto-telefono">
+                 <label for="fecha">Fecha:</label>
+                 <input type="date" id="fecha">
+
+                 <label for="hora">Hora:</label>
+                 <input type="time" id="hora" min="9:00" max="18:00">
+               </div>
+            </fieldset>
+
+            
+             <input type="submit" value="Enviar" class="boton-enviar">
+             
+
+
+        </div>
+            </form>
+
+    </main>
+
+    <footer class="site-footer seccion">
+     <div class="contenedor contenedor-footer">
+        <nav class="navegacion">
+            <a href="nosotros.html">Nosotros</a>
+            <a href="anuncios.html">Anuncios</a>
+            <a href="blog.html">Blog</a>
+            <a href="contacto.html">Contacto</a>
+         </nav>
+          <p class="copyright">Todos los Derechos Reservados 2026 &copy; </p>
+    </div>
+    </footer>
+    <script src="js/menu.js"></script>
+</body>
+</html>
